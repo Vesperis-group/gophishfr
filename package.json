@@ -22,7 +22,7 @@
   "devDependencies": {
     "@playwright/test": "1.62.1",
     "clean-css": "5.3.3",
-    "terser": "5.50.0",
+    "terser": "5.51.3",
     "webpack": "5.109.2"
   },
   "dependencies": {
